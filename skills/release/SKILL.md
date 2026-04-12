@@ -13,7 +13,7 @@ Default mode: active operator with explicit confirmations before important mutat
 
 1. Start with:
    ```bash
-   .agents/skills/release/scripts/inspect_release_state.sh
+   ./scripts/inspect_release_state.sh
    ```
    Use it to gather current branch, dirty-tree state, release branches, release tags, `gh` auth, workflow presence, and recent workflow runs.
 

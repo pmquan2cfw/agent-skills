@@ -1,0 +1,4 @@
+interface:
+  display_name: "EP Feature Impl"
+  short_description: "Repo-adaptive implementation plan"
+  default_prompt: "Use $ep-feature-implementation to create or refine /epics/<epic-name>/features/<feature-slug>/implementation-plan.md from the feature PRD and repo context using repo-adaptive implementation planning."

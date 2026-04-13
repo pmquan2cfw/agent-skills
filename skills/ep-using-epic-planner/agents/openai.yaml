@@ -1,0 +1,4 @@
+interface:
+  display_name: "EP Using Epic Planner"
+  short_description: "EP router and planning rules"
+  default_prompt: "Use $ep-using-epic-planner to route repo-adaptive EP planning work to the correct `ep-*` skill and apply the family planning rules."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "EP Feature Issue Plan"
+  short_description: "Repo-adaptive issue plan"
+  default_prompt: "Use $ep-feature-issue-plan to create or refine project-plan.md and issues-checklist.md from the feature PRD, implementation plan, and repo planning conventions."

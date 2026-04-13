@@ -1,0 +1,4 @@
+interface:
+  display_name: "EP Epic Arch"
+  short_description: "Repo-adaptive epic architecture"
+  default_prompt: "Use $ep-epic-arch to create or refine /epics/<epic-name>/arch.md from epic.md and repo context using repo-adaptive architecture planning."

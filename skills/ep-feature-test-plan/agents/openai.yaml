@@ -1,0 +1,4 @@
+interface:
+  display_name: "EP Feature Test Plan"
+  short_description: "Repo-adaptive test plan"
+  default_prompt: "Use $ep-feature-test-plan to create or refine test-strategy.md, test-issues-checklist.md, and qa-plan.md from the feature PRD, implementation plan, and repo test context, refining against project-plan.md when present."

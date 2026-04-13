@@ -1,0 +1,4 @@
+interface:
+  display_name: "EP Epic PRD"
+  short_description: "Repo-adaptive epic PRD"
+  default_prompt: "Use $ep-epic-prd to create or refine /epics/<epic-name>/epic.md from raw input, repo context, and user context using repo-adaptive planning defaults."

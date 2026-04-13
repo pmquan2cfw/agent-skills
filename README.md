@@ -46,6 +46,18 @@ npx skills remove       # Remove interactively
 | `slides` | Create/edit `.pptx` presentations with layout helpers |
 | `spreadsheet` | Create/edit `.xlsx` files with formula-aware workflows |
 
+### Planning Skills
+
+| Skill | Purpose |
+|-------|---------|
+| `ep-using-epic-planner` | Entrypoint/router for the EP planning family; decides which `ep-*` skill should run next |
+| `ep-epic-prd` | Create/refine `/epics/<epic-name>/epic.md` from raw inputs and repo context |
+| `ep-epic-arch` | Create/refine `/epics/<epic-name>/arch.md` from the epic PRD and repo context |
+| `ep-feature-prd` | Create/refine `/epics/<epic-name>/features/<feature-slug>/prd.md` from epic artifacts |
+| `ep-feature-implementation` | Create/refine `/epics/<epic-name>/features/<feature-slug>/implementation-plan.md` |
+| `ep-feature-issue-plan` | Create/refine `project-plan.md` and `issues-checklist.md` for a feature |
+| `ep-feature-test-plan` | Create/refine `test-strategy.md`, `test-issues-checklist.md`, and `qa-plan.md` |
+
 ## Recommended External Skills
 
 Install additional skills from the community. Browse all skills at [skills.sh](https://skills.sh/).

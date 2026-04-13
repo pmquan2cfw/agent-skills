@@ -1,0 +1,4 @@
+interface:
+  display_name: "EP Feature PRD"
+  short_description: "Repo-adaptive feature PRD"
+  default_prompt: "Use $ep-feature-prd to create or refine /epics/<epic-name>/features/<feature-slug>/prd.md from epic.md, arch.md when present, and repo context using repo-adaptive planning defaults."
